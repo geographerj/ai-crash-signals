@@ -1,9 +1,9 @@
 {
- "computed_at": "2026-12-16T06:34:59+00:00",
+ "computed_at": "2026-12-16T21:46:15+00:00",
  "level": 1,
  "level_name": "Watch",
  "reason": "Watch: AI credit stress (CoreWeave distressed, Oracle CDS near record) and memory equities down sharply; macro flags: S&P 500 month-end close below its 10-month average, high-yield spread tripped.",
- "build": "26f5f27",
+ "build": "c694d87",
  "indicators": [
   {
    "id": "sp500_trend",
@@ -43,9 +43,9 @@
    "group": "macro",
    "name": "High-yield spread (HY OAS)",
    "status": "tripped",
-   "value_text": "3.85 pts; +114 bp over 3 months",
+   "value_text": "3.91 pts; +115 bp over 3 months",
    "trigger_text": "At or above 5.0 or up 100 bp in 3 months (tripped); up 50 bp (watch)",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
    "stale": false
   },
@@ -78,7 +78,7 @@
    "status": "context",
    "value_text": "Target range 4.00-4.25%; effective 4.14%; last move a hike on 2026-12-10",
    "trigger_text": "Context only, never tripped",
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "source_url": "https://fred.stlouisfed.org/series/DFF",
    "stale": false
   },
